@@ -1,0 +1,1 @@
+frame 6307 slot 3: dcb 1535 dw, ib 8224 dw, 2 draws, 0 dispatches, 6 dma, 2 set_base, 9264 MiB resident

@@ -1,0 +1,1 @@
+acb 1968 slot 0: dcb 61 dw, ib 152 dw, 0 draws, 0 dispatches, 2 dma, 0 set_base, 9264 MiB resident
